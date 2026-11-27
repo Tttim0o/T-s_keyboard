@@ -3,7 +3,7 @@ title: "T-s_keyboard"
 github: "https://github.com/Tttim0o/T-s_keyboard"
 description: "This keybaord is a standard 75% keyboard with a oled and rotary encoder, also ahs 3 programable keys"
 created_at: "2026-08-31"
-total_time: "36h"
+total_time: "29h 42m"
 ---
 
 # October 26, 2026: made the chematic
@@ -13,7 +13,7 @@ In this stage i made the schematic of my keyboard pcb. I had lots of trouble fig
 
 ![](https://fabricate.hackclub-assets.com/ce89b720a7d788d866c4180508ac25f3575ec985012e1ffe66d827343902d780/image-png/image.png)
 
-**Total time spent: 5h**
+**Total time spent: 3h 42m**
 
 # October 31, 2026: Routing and starting with the pcb.
 <!-- fabricate:entry 1710 -->
@@ -22,7 +22,7 @@ today i designed the pcb,routed it for the first time. It took me a lot longer t
 
 ![](https://fabricate.hackclub-assets.com/f772c746a1f39841e16a5c2603bd9b923d479300c2da7290a3b68069b51ba7b4/image-jpeg/643453633-60e142ee-38d4-4600-a829-4b8b79bdc3ec.jpg)
 
-**Total time spent: 5h**
+**Total time spent: 4h**
 
 # October 31, 2026 (entry 2): continuing the pcb work
 <!-- fabricate:entry 1711 -->
@@ -31,7 +31,7 @@ Today i continued with the pcb stuff, i added the pi pico model and fixed some m
 
 ![](https://fabricate.hackclub-assets.com/b948fc09e869204a44fc7a4b2eef0ee091c2fc7e09f9db015be3702a6157353c/image-jpeg/643453643-36024647-c5c0-42f4-829d-c76be4d7c035.jpg)
 
-**Total time spent: 5h**
+**Total time spent: 3h**
 
 # October 31, 2026 (entry 3): imported the pcb
 <!-- fabricate:entry 1712 -->
@@ -40,7 +40,7 @@ Since i basically finished the pcb last time I added 3d parts and imported it to
 
 ![](https://fabricate.hackclub-assets.com/e952aff0fc946de72ebd0c46855c0c665be1fe9cf107b70c155b6fbfc478cb29/image-png/643452420-184e9649-1884-4d6d-be60-fa316db40532.png)
 
-**Total time spent: 5h**
+**Total time spent: 2h 42m**
 
 # October 31, 2026 (entry 4): Started with the CAD work
 <!-- fabricate:entry 1714 -->
@@ -76,3 +76,12 @@ Today i completly finished off the case (including the top shell...) and started
 Today i fixed the changes the reviewers told me to make to submit and approve the project, i haven't had much time lately so its i belive a week since i was told to make them.
 
 **Total time spent: 1h**
+
+# November 27, 2026: Fixed things needed to resubmit
+<!-- fabricate:entry 4063 -->
+
+Today I finally got to fixing the errors I made after a week. I fixed the cad models whitch were corrupted, and corrected the time tracked on the project.
+
+![](https://fabricate.hackclub-assets.com/6a4b9105c8aecf5c2888eb4d34a5b2616a0c5f556ebd510c199d986fac604c5f/image-png/image.png)
+
+**Total time spent: 18m**

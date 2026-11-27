@@ -61,11 +61,11 @@ Today i moved on with the case a bit more and started making holes for the screw
 
 **Total time spent: 5h**
 
-# August 30, 2026: finished the case and started fw work
+# August 30, 2026: finished the case and started fw work (also finished it)
 <!-- fabricate:entry 1716 -->
 
 ![](https://fabricate.hackclub-assets.com/3ce5e44bc15f521fe82aa699eb64d314d8e7f09da993c008d8c3a7f5cb4e4b70/image-png/643450960-ecde858f-7600-4b83-a16d-414848d3ae5b.png)
-Today i completly finished off the case (including the top shell...) and started working on the software from whitch i sadly dont think i dont have photos of.
+Today i completly finished off the case (including the top shell...) and started working on the software from whitch i sadly dont think i dont have photos of. I also finished the software.
 
 **Total time spent: 5h**
 
@@ -80,7 +80,7 @@ Today i fixed the changes the reviewers told me to make to submit and approve th
 # November 27, 2026: Fixed things needed to resubmit
 <!-- fabricate:entry 4063 -->
 
-Today I finally got to fixing the errors I made after a week. I fixed the cad models whitch were corrupted, and corrected the time tracked on the project.
+Today I finally got to fixing the errors I made after a week. I fixed the cad models whitch were corrupted, and corrected the time tracked on the project. Also fixed the dates.
 
 ![](https://fabricate.hackclub-assets.com/6a4b9105c8aecf5c2888eb4d34a5b2616a0c5f556ebd510c199d986fac604c5f/image-png/image.png)
 

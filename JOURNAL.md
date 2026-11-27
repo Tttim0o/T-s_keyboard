@@ -6,7 +6,7 @@ created_at: "2026-08-31"
 total_time: "29h 42m"
 ---
 
-# October 26, 2026: made the chematic
+# August 13, 2026: made the chematic
 <!-- fabricate:entry 1312 -->
 
 In this stage i made the schematic of my keyboard pcb. I had lots of trouble figuring out how to connect everything together and make it work. i also added the oled and rotary encoder.
@@ -15,7 +15,7 @@ In this stage i made the schematic of my keyboard pcb. I had lots of trouble fig
 
 **Total time spent: 3h 42m**
 
-# October 31, 2026: Routing and starting with the pcb.
+# August 17, 2026: Routing and starting with the pcb.
 <!-- fabricate:entry 1710 -->
 
 today i designed the pcb,routed it for the first time. It took me a lot longer than i expected. I also fixed some misstakes in the schematic (mainly encoder).
@@ -24,7 +24,7 @@ today i designed the pcb,routed it for the first time. It took me a lot longer t
 
 **Total time spent: 4h**
 
-# October 31, 2026 (entry 2): continuing the pcb work
+# August 19, 2026: continuing the pcb work
 <!-- fabricate:entry 1711 -->
 
 Today i continued with the pcb stuff, i added the pi pico model and fixed some major misstakes in the schematic, including encoder issues (again). I think i dont have enough pins for everything.
@@ -33,7 +33,7 @@ Today i continued with the pcb stuff, i added the pi pico model and fixed some m
 
 **Total time spent: 3h**
 
-# October 31, 2026 (entry 3): imported the pcb
+# August 22, 2026: imported the pcb
 <!-- fabricate:entry 1712 -->
 
 Since i basically finished the pcb last time I added 3d parts and imported it to the cad, i started preparing the enviroment and learned some basic commands... Here claude helped me a bit with the import.
@@ -42,7 +42,7 @@ Since i basically finished the pcb last time I added 3d parts and imported it to
 
 **Total time spent: 2h 42m**
 
-# October 31, 2026 (entry 4): Started with the CAD work
+# August 25, 2026: Started with the CAD work
 <!-- fabricate:entry 1714 -->
 
 Here i started working on the case, claude AI  was helping me again a bit since I didn't know any cad commands, tools... It was easier than i thought.
@@ -52,7 +52,7 @@ Here i started working on the case, claude AI  was helping me again a bit since 
 
 **Total time spent: 5h**
 
-# October 31, 2026 (entry 5): screw holes in the case
+# August 28, 2026: screw holes in the case
 <!-- fabricate:entry 1715 -->
 
 Today i moved on with the case a bit more and started making holes for the screws, it took me looong time to figure out the measures... claude helped me a bit with research on the measures and sizes of everything
@@ -61,7 +61,7 @@ Today i moved on with the case a bit more and started making holes for the screw
 
 **Total time spent: 5h**
 
-# October 31, 2026 (entry 6): finished the case and started fw work
+# August 30, 2026: finished the case and started fw work
 <!-- fabricate:entry 1716 -->
 
 ![](https://fabricate.hackclub-assets.com/3ce5e44bc15f521fe82aa699eb64d314d8e7f09da993c008d8c3a7f5cb4e4b70/image-png/643450960-ecde858f-7600-4b83-a16d-414848d3ae5b.png)
